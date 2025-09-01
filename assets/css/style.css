@@ -174,3 +174,33 @@ body {
   color: var(--Darkgrayblue);
   opacity: 0.5;
 }
+
+@media screen and (max-width: 750px) {
+  .card {
+    grid-template-columns: 1fr;
+    width: 90vw;
+    height: 900px;
+    align-content: flex-start;
+  }
+  .results {
+    border-radius: 2rem;
+    height: 460px;
+    width: 90vw;
+    padding: 1rem;
+  }
+  .summary {
+    border-radius: 0 0 2rem 2rem;
+    height: 350px;
+    padding: 1.5rem 1.5rem 2rem;
+  }
+  .summary h1 {
+    margin-bottom: 1rem;
+  }
+  .scorebar {
+    width: 100%;
+  }
+  .continue {
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
